@@ -1,5 +1,7 @@
 # Faust - Programming Language for Audio Applications and Plugins
 
+*[Leer en Español (Read in Spanish)](README-es.md)*
+
 ## Grame, Centre National de Creation Musicale: <https://www.grame.fr>
 
 Build status: [![Ubuntu](https://github.com/grame-cncm/faust/actions/workflows/ubuntu.yml/badge.svg)](https://github.com/grame-cncm/faust/actions/workflows/ubuntu.yml) [![MacOS](https://github.com/grame-cncm/faust/actions/workflows/macos.yml/badge.svg)](https://github.com/grame-cncm/faust/actions/workflows/macos.yml) [![Windows](https://github.com/grame-cncm/faust/actions/workflows/windows.yml/badge.svg)](https://github.com/grame-cncm/faust/actions/workflows/windows.yml)
